@@ -4,8 +4,8 @@
 
 **Student @ Zhejiang University** | AI & Open Source Enthusiast
 
-[![GitHub followers](https://img.shields.io/github/followers/ZXT-zjbiliy?style=social)](https://github.com/ZXT-zjbiliy)
-[![GitHub stars](https://img.shields.io/github/stars/ZXT-zjbiliy?style=social)](https://github.com/ZXT-zjbiliy)
+[![GitHub followers](https://img.shields.io/github/followers/ZJ-B111y?style=social)](https://github.com/ZJ-B111y)
+[![GitHub stars](https://img.shields.io/github/stars/ZJ-B111y?style=social)](https://github.com/ZJ-B111y)
 
 </div>
 
@@ -44,14 +44,14 @@
 <table>
 <tr>
 <td align="center" width="200">
-<a href="https://github.com/modelcontextprotocol/python-sdk/pulls?q=author%3AZXT-zjbiliy">
+<a href="https://github.com/modelcontextprotocol/python-sdk/pulls?q=author%3AZJ-B111y">
 <img src="https://github.com/modelcontextprotocol.png" width="80" height="80" style="border-radius:50%">
 <br><b>MCP Python SDK</b>
 <br><sub>feat: list_all pagination helpers</sub>
 </a>
 </td>
 <td align="center" width="200">
-<a href="https://github.com/langfuse/langfuse/pulls?q=author%3AZXT-zjbiliy">
+<a href="https://github.com/langfuse/langfuse/pulls?q=author%3AZJ-B111y">
 <img src="https://github.com/langfuse.png" width="80" height="80" style="border-radius:50%">
 <br><b>Langfuse</b>
 <br><sub>fix: Anthropic OTEL cache tokens</sub>
@@ -74,9 +74,9 @@
 ## Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZXT-zjbiliy/ZXT-zjbiliy/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZXT-zjbiliy/ZXT-zjbiliy/output/github-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZXT-zjbiliy/ZXT-zjbiliy/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZJ-B111y/ZJ-B111y/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZJ-B111y/ZJ-B111y/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZJ-B111y/ZJ-B111y/output/github-snake.svg" />
 </picture>
 
 ---
@@ -85,6 +85,6 @@
 
 *"The best way to predict the future is to invent it."* — Alan Kay
 
-![Visitors](https://komarev.com/ghpvc/?username=ZXT-zjbiliy&color=blue&style=flat)
+![Visitors](https://komarev.com/ghpvc/?username=ZJ-B111y&color=blue&style=flat)
 
 </div>
