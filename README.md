@@ -1,6 +1,6 @@
 <div align="center">
 
-# ZJbiliy
+# ZJ B111y
 
 **Student @ Zhejiang University** | AI & Open Source Enthusiast
 
