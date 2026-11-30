@@ -14,7 +14,7 @@
 ## About Me
 
 - 🎓 Student at **Zhejiang University**
-- 🤖 Passionate about **AI Infra**, **AI Agents**, **Multimodal Models**
+- 🤖 Passionate about **AI Post-training**, **AI Agents**, **Multimodal Models** & **AI Infra**
 - 🔧 Contributing to open-source projects in the AI ecosystem
 - 🏆 Multiple academic competition awards
 
