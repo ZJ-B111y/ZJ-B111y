@@ -65,9 +65,10 @@
 
 ## Research Interests
 
-- 🔬 Multimodal models and vision-language architectures
-- 🏗️ AI infrastructure and efficient training/inference
-- 🤖 Agent systems, MCP, and tool-use frameworks
+- 🧪 **AI Post-training** for foundation models
+- 🤖 **AI Agents**, MCP, and tool-use frameworks
+- 🔬 **Multimodal Models** and vision-language architectures
+- 🏗️ **AI Infra** for efficient training and inference
 
 ---
 
